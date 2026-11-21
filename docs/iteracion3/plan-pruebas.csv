@@ -1,0 +1,19 @@
+ID,Requisito,Precondicion,Pasos,Resultado esperado,Estado
+PT-01,RF-01,Cliente y vehículo activos; periodo sin obligación,Crear mensualidad del periodo,201; tarifa vigente y saldo inicial igual al importe,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-02,RF-01 / RNF-01,Mensualidad ya creada,Repetir mismo vehículo y periodo,409; una sola mensualidad,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-03,RF-02,Mensualidad con saldo,Registrar efectivo sin referencia,201; pago por saldo completo y saldo cero,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-04,RF-02 / RNF-06,Mensualidad con saldo,Registrar transferencia con referencia TR-DEMO-001,201; referencia e importe persistidos,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-05,RF-02 / RNF-06,Saldo pendiente,Enviar transferencia o tarjeta sin referencia,400; saldo y pagos intactos,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-06,RF-02 / RNF-01,Mensualidad pagada,Intentar registrar otro pago,409; no se duplica el recaudo,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-07,RF-03,Pagos y mensualidades existentes,Abrir Pagos y Mensualidades,"Se muestran campos definidos, estados y saldo",Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-08,RF-06 / RNF-03,Administrador; pago registrado,Anular con motivo Corrección de prueba,"ANULADO; conserva valor, ID, autor y fecha; saldo actualizado",Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-09,RF-06 / RNF-02,Operador autenticado,Invocar anulación por API,403; registro sin cambios,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-10,RF-04,Vehículo por horas; cotización obtenida,Confirmar con expected_amount diferente al cálculo,409; no finaliza ni libera celda,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-11,RF-04,Movimiento por horas vigente,Cotizar y confirmar con medio y referencia válidos,Finaliza movimiento y libera celda; conserva cobro y tarifa,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-12,RNF-05,Pago confirmado en base de pruebas persistente,Detener y reiniciar API; autenticar y consultar,Pago y auditoría iguales; no usar base temporal para esta prueba,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-13,RF-02 / RNF-01,Una mensualidad impaga,Enviar simultáneamente dos POST /payments,Una operación 201 y otra 409; un solo pago y saldo cero,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-14,RNF-02,Sin cookie de sesión,Consultar pagos y comprobante mensual,401; no expone datos,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-15,RNF-06,Mensualidad pendiente; saldo conocido,Enviar amount=1 o valor negativo junto con pago válido,Servidor ignora amount del cliente y registra únicamente saldo calculado; no crea sobrepago,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-16,RF-05,Pago mensual registrado,Abrir comprobante desde Pagos e imprimir a PDF,"ID, placa, periodo, fecha, operador, valor y medio; aviso no factura",Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-17,RF-05 / RF-06,Pago mensual anulado con motivo,Consultar su comprobante,Conserva importe original; muestra ANULADO y motivo,Plan; consultar resultados-integracion.json para ejecución automatizada parcial
+PT-18,RF-06 / RNF-03,Administrador; pago registrado,Intentar anular sin motivo; luego con motivo; repetir,"400, 200, 409 respectivamente; una sola anulación válida",Plan; consultar resultados-integracion.json para ejecución automatizada parcial

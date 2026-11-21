@@ -1,0 +1,7 @@
+RF,HU,CU,Mockup,Ruta,Pruebas
+RF-01,HU-01,CU-01,M-01,POST /api/memberships,PT-01; PT-02
+RF-02,HU-02,CU-02,M-02,POST /api/payments,PT-03; PT-04; PT-05; PT-06; PT-13
+RF-03,HU-03,CU-03,M-03,GET /api/memberships; GET /api/payments,PT-07
+RF-04,HU-04,CU-04,M-04,GET /api/exit-check/:plate; POST /api/exits,PT-10; PT-11
+RF-05,HU-05,CU-05,M-05,GET /api/payments/:id/receipt; GET /api/movements/:id,PT-16; PT-17
+RF-06,HU-06,CU-06,M-06,POST /api/payments/:id/void; POST /api/movements/:id/void,PT-08; PT-09; PT-17; PT-18

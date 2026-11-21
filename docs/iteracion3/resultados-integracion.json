@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-20T02:53:17.982Z",
+  "environment": "MongoDB replica set aislado; datos ficticios",
+  "results": [
+    {
+      "id": "CP-01",
+      "case": "Sin sesión no permite consultar celdas",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-02",
+      "case": "Crear operador",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-03",
+      "case": "Usuario duplicado normalizado",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-04",
+      "case": "Contraseña corta rechazada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-05",
+      "case": "Contraseña larga rechazada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-06",
+      "case": "Contraseña multibyte rechazada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-07",
+      "case": "Límite contraseña 12 caracteres aceptado",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-08",
+      "case": "Operador no administra usuarios",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-09",
+      "case": "Operador no crea celdas",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-10",
+      "case": "Usuario inexistente devuelve 404",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-11",
+      "case": "No permite modificar cuenta propia",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-12",
+      "case": "Editar nombre y usuario revoca sesión",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-13",
+      "case": "Cambio de rol aplica y revoca sesión",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-14",
+      "case": "Crear celda",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-15",
+      "case": "Código duplicado normalizado",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-16",
+      "case": "Tipo inexistente rechazado",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-17",
+      "case": "Celda inexistente devuelve 404",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-18",
+      "case": "Editar código y tipo",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-19",
+      "case": "Celda inactiva no admite entrada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-20",
+      "case": "Celda incompatible no admite entrada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-21",
+      "case": "Entrada conserva operador y ocupa celda",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-22",
+      "case": "No desactiva ni edita celda ocupada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-23",
+      "case": "Entrada duplicada rechazada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-24",
+      "case": "Tarifa histórica preservada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-25",
+      "case": "Importe incorrecto no libera celda",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-26",
+      "case": "Tarjeta sin referencia rechazada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-27",
+      "case": "Salida libera celda y mantiene comprobante",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-28",
+      "case": "Salida duplicada rechazada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-29",
+      "case": "Concurrencia: una sola entrada por celda",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-30",
+      "case": "Desactivar usuario bloquea login y sesión sin borrar historial",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-31",
+      "case": "Cambio de contraseña revoca sesión",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-32",
+      "case": "Mensualidad impaga bloquea ingreso",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-33",
+      "case": "Mensualidad duplicada rechazada",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-34",
+      "case": "Pago único, ingreso mensual y salida sin recobro",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-35",
+      "case": "Comprobante mensual: acceso autenticado y datos consistentes",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-36",
+      "case": "Comprobante mensual: inexistente y malformado",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-37",
+      "case": "Anulación mensual exige administrador y motivo; comprobante conserva trazabilidad",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-38",
+      "case": "Anulación horaria mantiene pago e historial",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-39",
+      "case": "Campos secretos no salen en listado de usuarios",
+      "status": "APROBADO"
+    },
+    {
+      "id": "CP-40",
+      "case": "Navegador: comprobante mensual anulado visible e imprimible",
+      "status": "APROBADO"
+    }
+  ]
+}

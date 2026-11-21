@@ -1,0 +1,8 @@
+{
+  "ids": 212,
+  "references": 566,
+  "duplicate_ids": 0,
+  "dangling_references": [],
+  "diagrams": 3,
+  "validation": "Estructura JSON, IDs y referencias. Apertura/exportación en StarUML pendiente; SVG generado desde los mismos datos, no exportado por StarUML."
+}

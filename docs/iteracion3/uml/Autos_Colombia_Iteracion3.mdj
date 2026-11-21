@@ -1,0 +1,3634 @@
+{
+  "_type": "Project",
+  "_id": "9e2ecf922cbf490d999627a0becfcecd",
+  "name": "Autos Colombia · Iteración 3",
+  "ownedElements": [
+    {
+      "_type": "UMLModel",
+      "_id": "99849aa2339340bf8303f4b6637f9f3b",
+      "name": "Iteraciones 1, 2 y 3",
+      "ownedElements": [
+        {
+          "_type": "UMLPackage",
+          "_id": "b74fc43b818c488d93089bf0a57d3abf",
+          "name": "CU-03 · Gestión de pagos",
+          "ownedElements": [
+            {
+              "_type": "UMLUseCaseDiagram",
+              "_id": "75a6581e0db84a3a88c7fcceaabd7d9d",
+              "name": "CU-03 · Gestión de pagos",
+              "ownedViews": [
+                {
+                  "_type": "UMLActorView",
+                  "_id": "330108ae40ee4e43a019142c6273c885",
+                  "name": "",
+                  "model": {
+                    "$ref": "511f980ca4494fc7b3522bd2b64090c7"
+                  },
+                  "left": 45,
+                  "top": 260,
+                  "width": 130,
+                  "height": 95,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "7dd7671d148c4144b5d5f243f2b79c2f",
+                      "name": "",
+                      "model": {
+                        "$ref": "511f980ca4494fc7b3522bd2b64090c7"
+                      },
+                      "left": 50,
+                      "top": 265,
+                      "width": 120,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "822ffc31cc29461fbb8e36a632070b18",
+                          "name": "",
+                          "text": "Operador",
+                          "left": 51,
+                          "top": 266,
+                          "width": 118,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "7dd7671d148c4144b5d5f243f2b79c2f"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "330108ae40ee4e43a019142c6273c885"
+                      },
+                      "nameLabel": {
+                        "$ref": "822ffc31cc29461fbb8e36a632070b18"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  },
+                  "nameCompartment": {
+                    "$ref": "7dd7671d148c4144b5d5f243f2b79c2f"
+                  }
+                },
+                {
+                  "_type": "UMLActorView",
+                  "_id": "3135f8595bc748aba03cd57c209ee227",
+                  "name": "",
+                  "model": {
+                    "$ref": "a5c417f0ab26422090fbcb92709b65b1"
+                  },
+                  "left": 1000,
+                  "top": 260,
+                  "width": 150,
+                  "height": 95,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "4e6e3e8db1c4471c83e0259ae1bf7ec3",
+                      "name": "",
+                      "model": {
+                        "$ref": "a5c417f0ab26422090fbcb92709b65b1"
+                      },
+                      "left": 1005,
+                      "top": 265,
+                      "width": 140,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "1f47081e526a496c9a5e54acd1e240cf",
+                          "name": "",
+                          "text": "Administrador",
+                          "left": 1006,
+                          "top": 266,
+                          "width": 138,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "4e6e3e8db1c4471c83e0259ae1bf7ec3"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "3135f8595bc748aba03cd57c209ee227"
+                      },
+                      "nameLabel": {
+                        "$ref": "1f47081e526a496c9a5e54acd1e240cf"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  },
+                  "nameCompartment": {
+                    "$ref": "4e6e3e8db1c4471c83e0259ae1bf7ec3"
+                  }
+                },
+                {
+                  "_type": "UMLUseCaseView",
+                  "_id": "c0f95802346a4e09afef9d751db7e556",
+                  "name": "",
+                  "model": {
+                    "$ref": "41b6e1dca77c4231ad5999678921c4f1"
+                  },
+                  "left": 390,
+                  "top": 130,
+                  "width": 410,
+                  "height": 60,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "8d576a761e9a4d878599069727625d0c",
+                      "name": "",
+                      "model": {
+                        "$ref": "41b6e1dca77c4231ad5999678921c4f1"
+                      },
+                      "left": 395,
+                      "top": 135,
+                      "width": 400,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "3554be9b0c954a7bac0094d97d2f834a",
+                          "name": "",
+                          "text": "CU-01 Crear mensualidad",
+                          "left": 396,
+                          "top": 136,
+                          "width": 398,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "8d576a761e9a4d878599069727625d0c"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "c0f95802346a4e09afef9d751db7e556"
+                      },
+                      "nameLabel": {
+                        "$ref": "3554be9b0c954a7bac0094d97d2f834a"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  },
+                  "nameCompartment": {
+                    "$ref": "8d576a761e9a4d878599069727625d0c"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "9b9bd270606f4581a0cd840479958025",
+                  "name": "",
+                  "model": {
+                    "$ref": "1216b654a79d4b12bd1e065eb225319a"
+                  },
+                  "tail": {
+                    "$ref": "3135f8595bc748aba03cd57c209ee227"
+                  },
+                  "head": {
+                    "$ref": "c0f95802346a4e09afef9d751db7e556"
+                  },
+                  "points": "1000:320;800:160",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "72eb9d41569d4aa98f479f9da9d038ab",
+                  "name": "",
+                  "model": {
+                    "$ref": "64631b915e984ff1b5f96243d33c188b"
+                  },
+                  "tail": {
+                    "$ref": "330108ae40ee4e43a019142c6273c885"
+                  },
+                  "head": {
+                    "$ref": "c0f95802346a4e09afef9d751db7e556"
+                  },
+                  "points": "175:320;390:160",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLUseCaseView",
+                  "_id": "b77fb91d6b53470a9df11e0892eec14b",
+                  "name": "",
+                  "model": {
+                    "$ref": "a515833a302c4fbf9e363516ea66b09b"
+                  },
+                  "left": 390,
+                  "top": 226,
+                  "width": 410,
+                  "height": 60,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "736415a977254b23a0946a52c833e77b",
+                      "name": "",
+                      "model": {
+                        "$ref": "a515833a302c4fbf9e363516ea66b09b"
+                      },
+                      "left": 395,
+                      "top": 231,
+                      "width": 400,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "f80ae043a88141d3ba178d9c625a38a4",
+                          "name": "",
+                          "text": "CU-02 Registrar pago",
+                          "left": 396,
+                          "top": 232,
+                          "width": 398,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "736415a977254b23a0946a52c833e77b"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "b77fb91d6b53470a9df11e0892eec14b"
+                      },
+                      "nameLabel": {
+                        "$ref": "f80ae043a88141d3ba178d9c625a38a4"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  },
+                  "nameCompartment": {
+                    "$ref": "736415a977254b23a0946a52c833e77b"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "8437de140b094b7cb439a795e24461fb",
+                  "name": "",
+                  "model": {
+                    "$ref": "d80c1871602e497a8f25ce9f4b08a3bd"
+                  },
+                  "tail": {
+                    "$ref": "3135f8595bc748aba03cd57c209ee227"
+                  },
+                  "head": {
+                    "$ref": "b77fb91d6b53470a9df11e0892eec14b"
+                  },
+                  "points": "1000:320;800:256",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "cb0c8e94050e4a93bf72d5706474094f",
+                  "name": "",
+                  "model": {
+                    "$ref": "09812e5f2cb8431aa0569cb617499c9a"
+                  },
+                  "tail": {
+                    "$ref": "330108ae40ee4e43a019142c6273c885"
+                  },
+                  "head": {
+                    "$ref": "b77fb91d6b53470a9df11e0892eec14b"
+                  },
+                  "points": "175:320;390:256",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLUseCaseView",
+                  "_id": "bf6e95a46f404553bd5c04a5111ccedb",
+                  "name": "",
+                  "model": {
+                    "$ref": "d65a80b8810840d4981760c19d73a707"
+                  },
+                  "left": 390,
+                  "top": 322,
+                  "width": 410,
+                  "height": 60,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "cd532cdc293745b493b049d11bbad39c",
+                      "name": "",
+                      "model": {
+                        "$ref": "d65a80b8810840d4981760c19d73a707"
+                      },
+                      "left": 395,
+                      "top": 327,
+                      "width": 400,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "26dbadbed733475b973fab033acb5acb",
+                          "name": "",
+                          "text": "CU-03 Consultar pagos y saldos",
+                          "left": 396,
+                          "top": 328,
+                          "width": 398,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "cd532cdc293745b493b049d11bbad39c"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "bf6e95a46f404553bd5c04a5111ccedb"
+                      },
+                      "nameLabel": {
+                        "$ref": "26dbadbed733475b973fab033acb5acb"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  },
+                  "nameCompartment": {
+                    "$ref": "cd532cdc293745b493b049d11bbad39c"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "c48159989a4f44be91573f9828125ddb",
+                  "name": "",
+                  "model": {
+                    "$ref": "bcefd97f772f45b890368ebadedc573e"
+                  },
+                  "tail": {
+                    "$ref": "3135f8595bc748aba03cd57c209ee227"
+                  },
+                  "head": {
+                    "$ref": "bf6e95a46f404553bd5c04a5111ccedb"
+                  },
+                  "points": "1000:320;800:352",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "65eceffd71c444ca9fef349011684055",
+                  "name": "",
+                  "model": {
+                    "$ref": "9469882d18754368a19d85fe35e63012"
+                  },
+                  "tail": {
+                    "$ref": "330108ae40ee4e43a019142c6273c885"
+                  },
+                  "head": {
+                    "$ref": "bf6e95a46f404553bd5c04a5111ccedb"
+                  },
+                  "points": "175:320;390:352",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLUseCaseView",
+                  "_id": "2113c023619643d58bded374806c7af8",
+                  "name": "",
+                  "model": {
+                    "$ref": "4111b4a17fa448d98ded58d6e914f74a"
+                  },
+                  "left": 390,
+                  "top": 418,
+                  "width": 410,
+                  "height": 60,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "06f3e8e8b4c44b60a87d8e29921abf33",
+                      "name": "",
+                      "model": {
+                        "$ref": "4111b4a17fa448d98ded58d6e914f74a"
+                      },
+                      "left": 395,
+                      "top": 423,
+                      "width": 400,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "5ddb5635ddd24f34a6e6b548227945b6",
+                          "name": "",
+                          "text": "CU-04 Cobrar salida por horas",
+                          "left": 396,
+                          "top": 424,
+                          "width": 398,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "06f3e8e8b4c44b60a87d8e29921abf33"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "2113c023619643d58bded374806c7af8"
+                      },
+                      "nameLabel": {
+                        "$ref": "5ddb5635ddd24f34a6e6b548227945b6"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  },
+                  "nameCompartment": {
+                    "$ref": "06f3e8e8b4c44b60a87d8e29921abf33"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "ae8c9e77a10a42e3ab05ec16b5497c6d",
+                  "name": "",
+                  "model": {
+                    "$ref": "f6174dde9c1d4e8caa657b69c1c1dfbe"
+                  },
+                  "tail": {
+                    "$ref": "3135f8595bc748aba03cd57c209ee227"
+                  },
+                  "head": {
+                    "$ref": "2113c023619643d58bded374806c7af8"
+                  },
+                  "points": "1000:320;800:448",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "a2fe0dd2a22948a79ee62aba076812f3",
+                  "name": "",
+                  "model": {
+                    "$ref": "d36c45e6c73a4280ba549741aa00f5fc"
+                  },
+                  "tail": {
+                    "$ref": "330108ae40ee4e43a019142c6273c885"
+                  },
+                  "head": {
+                    "$ref": "2113c023619643d58bded374806c7af8"
+                  },
+                  "points": "175:320;390:448",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLUseCaseView",
+                  "_id": "cd8611a6196145b0a89c9cb51206c53b",
+                  "name": "",
+                  "model": {
+                    "$ref": "6f14cc3fd4044b61bb0332bf28aa3b7b"
+                  },
+                  "left": 390,
+                  "top": 514,
+                  "width": 410,
+                  "height": 60,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "079fff53a15d4ec381d90c595f086111",
+                      "name": "",
+                      "model": {
+                        "$ref": "6f14cc3fd4044b61bb0332bf28aa3b7b"
+                      },
+                      "left": 395,
+                      "top": 519,
+                      "width": 400,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "377680a65f314485a154b62fa25b9990",
+                          "name": "",
+                          "text": "CU-05 Obtener comprobante",
+                          "left": 396,
+                          "top": 520,
+                          "width": 398,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "079fff53a15d4ec381d90c595f086111"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "cd8611a6196145b0a89c9cb51206c53b"
+                      },
+                      "nameLabel": {
+                        "$ref": "377680a65f314485a154b62fa25b9990"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  },
+                  "nameCompartment": {
+                    "$ref": "079fff53a15d4ec381d90c595f086111"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "06a5679d63b943469c6ffc6e1b56434c",
+                  "name": "",
+                  "model": {
+                    "$ref": "93be4d2e46434501aeaefc4e1e4c0018"
+                  },
+                  "tail": {
+                    "$ref": "3135f8595bc748aba03cd57c209ee227"
+                  },
+                  "head": {
+                    "$ref": "cd8611a6196145b0a89c9cb51206c53b"
+                  },
+                  "points": "1000:320;800:544",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "644988778dfb4de8932bf74ebff066c2",
+                  "name": "",
+                  "model": {
+                    "$ref": "f39ffb32ba7f42f18bc09ae30d3b4c9f"
+                  },
+                  "tail": {
+                    "$ref": "330108ae40ee4e43a019142c6273c885"
+                  },
+                  "head": {
+                    "$ref": "cd8611a6196145b0a89c9cb51206c53b"
+                  },
+                  "points": "175:320;390:544",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                },
+                {
+                  "_type": "UMLUseCaseView",
+                  "_id": "e4581082490f47e28c9428f7a7a04b85",
+                  "name": "",
+                  "model": {
+                    "$ref": "a952bde3f794467aafaec3623faee4da"
+                  },
+                  "left": 390,
+                  "top": 610,
+                  "width": 410,
+                  "height": 60,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "22f458364586458b8ab32575c39ec32a",
+                      "name": "",
+                      "model": {
+                        "$ref": "a952bde3f794467aafaec3623faee4da"
+                      },
+                      "left": 395,
+                      "top": 615,
+                      "width": 400,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "c5ffec9a2b284f15a10e34980abda5aa",
+                          "name": "",
+                          "text": "CU-06 Anular pago con motivo",
+                          "left": 396,
+                          "top": 616,
+                          "width": 398,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "22f458364586458b8ab32575c39ec32a"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "e4581082490f47e28c9428f7a7a04b85"
+                      },
+                      "nameLabel": {
+                        "$ref": "c5ffec9a2b284f15a10e34980abda5aa"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  },
+                  "nameCompartment": {
+                    "$ref": "22f458364586458b8ab32575c39ec32a"
+                  }
+                },
+                {
+                  "_type": "UMLAssociationView",
+                  "_id": "786420b86e914c48bce205b033e40104",
+                  "name": "",
+                  "model": {
+                    "$ref": "b98320b22b5c4cc9a817ae1fd8cf32c5"
+                  },
+                  "tail": {
+                    "$ref": "3135f8595bc748aba03cd57c209ee227"
+                  },
+                  "head": {
+                    "$ref": "e4581082490f47e28c9428f7a7a04b85"
+                  },
+                  "points": "1000:320;800:640",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "75a6581e0db84a3a88c7fcceaabd7d9d"
+                  }
+                }
+              ],
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLActor",
+              "_id": "511f980ca4494fc7b3522bd2b64090c7",
+              "name": "Operador",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLActor",
+              "_id": "a5c417f0ab26422090fbcb92709b65b1",
+              "name": "Administrador",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "41b6e1dca77c4231ad5999678921c4f1",
+              "name": "CU-01 Crear mensualidad",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "1216b654a79d4b12bd1e065eb225319a",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "165e4b81ad834052a02fc56524bb975e",
+                "name": "",
+                "reference": {
+                  "$ref": "a5c417f0ab26422090fbcb92709b65b1"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "1216b654a79d4b12bd1e065eb225319a"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "16aa7ef5299b4052a3fb9c6e510cb1df",
+                "name": "",
+                "reference": {
+                  "$ref": "41b6e1dca77c4231ad5999678921c4f1"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "1216b654a79d4b12bd1e065eb225319a"
+                }
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "64631b915e984ff1b5f96243d33c188b",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "7373888040654b5795ada3581120d090",
+                "name": "",
+                "reference": {
+                  "$ref": "511f980ca4494fc7b3522bd2b64090c7"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "64631b915e984ff1b5f96243d33c188b"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "47fef0093adb492b88698eba9b92f7f4",
+                "name": "",
+                "reference": {
+                  "$ref": "41b6e1dca77c4231ad5999678921c4f1"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "64631b915e984ff1b5f96243d33c188b"
+                }
+              }
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "a515833a302c4fbf9e363516ea66b09b",
+              "name": "CU-02 Registrar pago",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "d80c1871602e497a8f25ce9f4b08a3bd",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "8658498dfd9344b7a5bf46c2fc15554d",
+                "name": "",
+                "reference": {
+                  "$ref": "a5c417f0ab26422090fbcb92709b65b1"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "d80c1871602e497a8f25ce9f4b08a3bd"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "013628bbdc3742a28f53e0a35486ffce",
+                "name": "",
+                "reference": {
+                  "$ref": "a515833a302c4fbf9e363516ea66b09b"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "d80c1871602e497a8f25ce9f4b08a3bd"
+                }
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "09812e5f2cb8431aa0569cb617499c9a",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "093f52f0528f43dc96cdb80ff117a5dc",
+                "name": "",
+                "reference": {
+                  "$ref": "511f980ca4494fc7b3522bd2b64090c7"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "09812e5f2cb8431aa0569cb617499c9a"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "e3a1fbd7094f4ff2b299109929fe6685",
+                "name": "",
+                "reference": {
+                  "$ref": "a515833a302c4fbf9e363516ea66b09b"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "09812e5f2cb8431aa0569cb617499c9a"
+                }
+              }
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "d65a80b8810840d4981760c19d73a707",
+              "name": "CU-03 Consultar pagos y saldos",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "bcefd97f772f45b890368ebadedc573e",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "4490e45b79d940d496b0ffbc941d2fe8",
+                "name": "",
+                "reference": {
+                  "$ref": "a5c417f0ab26422090fbcb92709b65b1"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "bcefd97f772f45b890368ebadedc573e"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "19f51c1eac7e4c5bb2c97f8fd2b8af7e",
+                "name": "",
+                "reference": {
+                  "$ref": "d65a80b8810840d4981760c19d73a707"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "bcefd97f772f45b890368ebadedc573e"
+                }
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "9469882d18754368a19d85fe35e63012",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "853d87d0d32e4896a9af65029b25db45",
+                "name": "",
+                "reference": {
+                  "$ref": "511f980ca4494fc7b3522bd2b64090c7"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "9469882d18754368a19d85fe35e63012"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "9dad0595fa5e4acfa5f6983f35e81428",
+                "name": "",
+                "reference": {
+                  "$ref": "d65a80b8810840d4981760c19d73a707"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "9469882d18754368a19d85fe35e63012"
+                }
+              }
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "4111b4a17fa448d98ded58d6e914f74a",
+              "name": "CU-04 Cobrar salida por horas",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "f6174dde9c1d4e8caa657b69c1c1dfbe",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "e83a32f0963a4178a1d6c3e0176d7929",
+                "name": "",
+                "reference": {
+                  "$ref": "a5c417f0ab26422090fbcb92709b65b1"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "f6174dde9c1d4e8caa657b69c1c1dfbe"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "36329e87e1ec4b68b604a70c5cfdb4cd",
+                "name": "",
+                "reference": {
+                  "$ref": "4111b4a17fa448d98ded58d6e914f74a"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "f6174dde9c1d4e8caa657b69c1c1dfbe"
+                }
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "d36c45e6c73a4280ba549741aa00f5fc",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "d79b26c486df4291bf556bd8feb971c4",
+                "name": "",
+                "reference": {
+                  "$ref": "511f980ca4494fc7b3522bd2b64090c7"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "d36c45e6c73a4280ba549741aa00f5fc"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "015cf165d6e14846872689d68473b841",
+                "name": "",
+                "reference": {
+                  "$ref": "4111b4a17fa448d98ded58d6e914f74a"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "d36c45e6c73a4280ba549741aa00f5fc"
+                }
+              }
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "6f14cc3fd4044b61bb0332bf28aa3b7b",
+              "name": "CU-05 Obtener comprobante",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "93be4d2e46434501aeaefc4e1e4c0018",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "fc8e2d4ee1e94d349b8cc881dd4f69ee",
+                "name": "",
+                "reference": {
+                  "$ref": "a5c417f0ab26422090fbcb92709b65b1"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "93be4d2e46434501aeaefc4e1e4c0018"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "962d8e6a79eb4ef18915a60c93caa383",
+                "name": "",
+                "reference": {
+                  "$ref": "6f14cc3fd4044b61bb0332bf28aa3b7b"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "93be4d2e46434501aeaefc4e1e4c0018"
+                }
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "f39ffb32ba7f42f18bc09ae30d3b4c9f",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "3a09e83699eb4fb39e582232d2b992e0",
+                "name": "",
+                "reference": {
+                  "$ref": "511f980ca4494fc7b3522bd2b64090c7"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "f39ffb32ba7f42f18bc09ae30d3b4c9f"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "47dd4c1e4eee46f2b25e6dce00ce9d63",
+                "name": "",
+                "reference": {
+                  "$ref": "6f14cc3fd4044b61bb0332bf28aa3b7b"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "f39ffb32ba7f42f18bc09ae30d3b4c9f"
+                }
+              }
+            },
+            {
+              "_type": "UMLUseCase",
+              "_id": "a952bde3f794467aafaec3623faee4da",
+              "name": "CU-06 Anular pago con motivo",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              }
+            },
+            {
+              "_type": "UMLAssociation",
+              "_id": "b98320b22b5c4cc9a817ae1fd8cf32c5",
+              "name": "",
+              "_parent": {
+                "$ref": "b74fc43b818c488d93089bf0a57d3abf"
+              },
+              "end1": {
+                "_type": "UMLAssociationEnd",
+                "_id": "8b2d4da88a764484876de9ad3e7842c6",
+                "name": "",
+                "reference": {
+                  "$ref": "a5c417f0ab26422090fbcb92709b65b1"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "b98320b22b5c4cc9a817ae1fd8cf32c5"
+                }
+              },
+              "end2": {
+                "_type": "UMLAssociationEnd",
+                "_id": "c26babc51ab14df18a77d41e796c2f9a",
+                "name": "",
+                "reference": {
+                  "$ref": "a952bde3f794467aafaec3623faee4da"
+                },
+                "navigable": false,
+                "_parent": {
+                  "$ref": "b98320b22b5c4cc9a817ae1fd8cf32c5"
+                }
+              }
+            }
+          ],
+          "_parent": {
+            "$ref": "99849aa2339340bf8303f4b6637f9f3b"
+          }
+        },
+        {
+          "_type": "UMLCollaboration",
+          "_id": "1082c4997cf94fd5bc0cdfc44ed9cb6e",
+          "name": "SD-03 · Flujo integrado I1–I3",
+          "ownedElements": [
+            {
+              "_type": "UMLInteraction",
+              "_id": "6d4fbabe28274bf381f77a7cb2dfbd20",
+              "name": "SD-03 · Flujo integrado I1–I3",
+              "ownedElements": [
+                {
+                  "_type": "UMLSequenceDiagram",
+                  "_id": "54a033b1a9e94901a22cfa064bba4c79",
+                  "name": "SD-03 · Flujo integrado I1–I3",
+                  "ownedViews": [
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "6841345e81454e7ca14d099aa1062f6b",
+                      "name": "",
+                      "model": {
+                        "$ref": "a03c36e0a0ca47069fca04955ed0086b"
+                      },
+                      "left": 15,
+                      "top": 70,
+                      "width": 170,
+                      "height": 1220,
+                      "font": "Arial;13;0",
+                      "fillColor": "#ffffff",
+                      "lineColor": "#18344c",
+                      "fontColor": "#18344c",
+                      "wordWrap": true,
+                      "showShadow": false,
+                      "subViews": [
+                        {
+                          "_type": "UMLNameCompartmentView",
+                          "_id": "466f52ead2d44735bba1d0b56b81cd0e",
+                          "name": "",
+                          "model": {
+                            "$ref": "a03c36e0a0ca47069fca04955ed0086b"
+                          },
+                          "left": 20,
+                          "top": 75,
+                          "width": 160,
+                          "height": 32,
+                          "subViews": [
+                            {
+                              "_type": "LabelView",
+                              "_id": "5799197a9ea94dbca3d6c8aef47da250",
+                              "name": "",
+                              "text": "Administrador / operador",
+                              "left": 21,
+                              "top": 76,
+                              "width": 158,
+                              "height": 30,
+                              "font": "Arial;13;0",
+                              "horizontalAlignment": 2,
+                              "verticalAlignment": 5,
+                              "wordWrap": true,
+                              "_parent": {
+                                "$ref": "466f52ead2d44735bba1d0b56b81cd0e"
+                              }
+                            }
+                          ],
+                          "_parent": {
+                            "$ref": "6841345e81454e7ca14d099aa1062f6b"
+                          },
+                          "nameLabel": {
+                            "$ref": "5799197a9ea94dbca3d6c8aef47da250"
+                          }
+                        },
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "212ee058f71e41d7aae2b0501a729f17",
+                          "name": "",
+                          "model": {
+                            "$ref": "a03c36e0a0ca47069fca04955ed0086b"
+                          },
+                          "left": 100.0,
+                          "top": 115,
+                          "width": 1,
+                          "height": 1175,
+                          "_parent": {
+                            "$ref": "6841345e81454e7ca14d099aa1062f6b"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "nameCompartment": {
+                        "$ref": "466f52ead2d44735bba1d0b56b81cd0e"
+                      },
+                      "linePart": {
+                        "$ref": "212ee058f71e41d7aae2b0501a729f17"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "f36ffffa2819461ba301cc4b5b20dc56",
+                      "name": "",
+                      "model": {
+                        "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                      },
+                      "left": 325,
+                      "top": 70,
+                      "width": 170,
+                      "height": 1220,
+                      "font": "Arial;13;0",
+                      "fillColor": "#ffffff",
+                      "lineColor": "#18344c",
+                      "fontColor": "#18344c",
+                      "wordWrap": true,
+                      "showShadow": false,
+                      "subViews": [
+                        {
+                          "_type": "UMLNameCompartmentView",
+                          "_id": "6cd2e06b494f46d2b305ef5a59fc875c",
+                          "name": "",
+                          "model": {
+                            "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                          },
+                          "left": 330,
+                          "top": 75,
+                          "width": 160,
+                          "height": 32,
+                          "subViews": [
+                            {
+                              "_type": "LabelView",
+                              "_id": "28b4c748856b44d784768f97fb2edfca",
+                              "name": "",
+                              "text": "React · main.jsx",
+                              "left": 331,
+                              "top": 76,
+                              "width": 158,
+                              "height": 30,
+                              "font": "Arial;13;0",
+                              "horizontalAlignment": 2,
+                              "verticalAlignment": 5,
+                              "wordWrap": true,
+                              "_parent": {
+                                "$ref": "6cd2e06b494f46d2b305ef5a59fc875c"
+                              }
+                            }
+                          ],
+                          "_parent": {
+                            "$ref": "f36ffffa2819461ba301cc4b5b20dc56"
+                          },
+                          "nameLabel": {
+                            "$ref": "28b4c748856b44d784768f97fb2edfca"
+                          }
+                        },
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "bf41570dfbce42e5a488d7ebb271f6e4",
+                          "name": "",
+                          "model": {
+                            "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                          },
+                          "left": 410.0,
+                          "top": 115,
+                          "width": 1,
+                          "height": 1175,
+                          "_parent": {
+                            "$ref": "f36ffffa2819461ba301cc4b5b20dc56"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "nameCompartment": {
+                        "$ref": "6cd2e06b494f46d2b305ef5a59fc875c"
+                      },
+                      "linePart": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "f12a4f937d2e4f8dac86fc32870a75b4",
+                      "name": "",
+                      "model": {
+                        "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                      },
+                      "left": 695,
+                      "top": 70,
+                      "width": 170,
+                      "height": 1220,
+                      "font": "Arial;13;0",
+                      "fillColor": "#ffffff",
+                      "lineColor": "#18344c",
+                      "fontColor": "#18344c",
+                      "wordWrap": true,
+                      "showShadow": false,
+                      "subViews": [
+                        {
+                          "_type": "UMLNameCompartmentView",
+                          "_id": "c773a3a8035d464e898c23ab3074b3a1",
+                          "name": "",
+                          "model": {
+                            "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                          },
+                          "left": 700,
+                          "top": 75,
+                          "width": 160,
+                          "height": 32,
+                          "subViews": [
+                            {
+                              "_type": "LabelView",
+                              "_id": "92b993c4f2ed42729516e51154e1e711",
+                              "name": "",
+                              "text": "Express · index.js",
+                              "left": 701,
+                              "top": 76,
+                              "width": 158,
+                              "height": 30,
+                              "font": "Arial;13;0",
+                              "horizontalAlignment": 2,
+                              "verticalAlignment": 5,
+                              "wordWrap": true,
+                              "_parent": {
+                                "$ref": "c773a3a8035d464e898c23ab3074b3a1"
+                              }
+                            }
+                          ],
+                          "_parent": {
+                            "$ref": "f12a4f937d2e4f8dac86fc32870a75b4"
+                          },
+                          "nameLabel": {
+                            "$ref": "92b993c4f2ed42729516e51154e1e711"
+                          }
+                        },
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "78ab57878e784978b4b906c132d3b322",
+                          "name": "",
+                          "model": {
+                            "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                          },
+                          "left": 780.0,
+                          "top": 115,
+                          "width": 1,
+                          "height": 1175,
+                          "_parent": {
+                            "$ref": "f12a4f937d2e4f8dac86fc32870a75b4"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "nameCompartment": {
+                        "$ref": "c773a3a8035d464e898c23ab3074b3a1"
+                      },
+                      "linePart": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqLifelineView",
+                      "_id": "01df30a5eb0a4c299df3313114f57cde",
+                      "name": "",
+                      "model": {
+                        "$ref": "e793044d77524c36bfd76557620b69d8"
+                      },
+                      "left": 1065,
+                      "top": 70,
+                      "width": 170,
+                      "height": 1220,
+                      "font": "Arial;13;0",
+                      "fillColor": "#ffffff",
+                      "lineColor": "#18344c",
+                      "fontColor": "#18344c",
+                      "wordWrap": true,
+                      "showShadow": false,
+                      "subViews": [
+                        {
+                          "_type": "UMLNameCompartmentView",
+                          "_id": "1f9a3e4c795f4fc68d4eb693a03b1d61",
+                          "name": "",
+                          "model": {
+                            "$ref": "e793044d77524c36bfd76557620b69d8"
+                          },
+                          "left": 1070,
+                          "top": 75,
+                          "width": 160,
+                          "height": 32,
+                          "subViews": [
+                            {
+                              "_type": "LabelView",
+                              "_id": "c1d96b09dac847aeac1672cf8fb33b5e",
+                              "name": "",
+                              "text": "MongoDB · db.js",
+                              "left": 1071,
+                              "top": 76,
+                              "width": 158,
+                              "height": 30,
+                              "font": "Arial;13;0",
+                              "horizontalAlignment": 2,
+                              "verticalAlignment": 5,
+                              "wordWrap": true,
+                              "_parent": {
+                                "$ref": "1f9a3e4c795f4fc68d4eb693a03b1d61"
+                              }
+                            }
+                          ],
+                          "_parent": {
+                            "$ref": "01df30a5eb0a4c299df3313114f57cde"
+                          },
+                          "nameLabel": {
+                            "$ref": "c1d96b09dac847aeac1672cf8fb33b5e"
+                          }
+                        },
+                        {
+                          "_type": "UMLLinePartView",
+                          "_id": "e58f5f00461247898d2a53f2a783d0dc",
+                          "name": "",
+                          "model": {
+                            "$ref": "e793044d77524c36bfd76557620b69d8"
+                          },
+                          "left": 1150.0,
+                          "top": 115,
+                          "width": 1,
+                          "height": 1175,
+                          "_parent": {
+                            "$ref": "01df30a5eb0a4c299df3313114f57cde"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "nameCompartment": {
+                        "$ref": "1f9a3e4c795f4fc68d4eb693a03b1d61"
+                      },
+                      "linePart": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "d3b7774dd9f74c809e8aa1d00b0bd3c8",
+                      "name": "",
+                      "model": {
+                        "$ref": "c6e75e71938245dfa74f94c2b44f3fa4"
+                      },
+                      "tail": {
+                        "$ref": "212ee058f71e41d7aae2b0501a729f17"
+                      },
+                      "head": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "points": "100:188;410:188",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "047ec24cae9f4688add1a7ba189ded64",
+                          "name": "",
+                          "model": {
+                            "$ref": "c6e75e71938245dfa74f94c2b44f3fa4"
+                          },
+                          "hostEdge": {
+                            "$ref": "d3b7774dd9f74c809e8aa1d00b0bd3c8"
+                          },
+                          "text": "Crear usuario y celda (administrador)",
+                          "left": 105,
+                          "top": 166,
+                          "width": 300,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "d3b7774dd9f74c809e8aa1d00b0bd3c8"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "047ec24cae9f4688add1a7ba189ded64"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "f62a86fc82ed4ff9b7564dee09809305",
+                      "name": "",
+                      "model": {
+                        "$ref": "409a69f9f0eb4e35ac05a9add16aa778"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:225;780:225",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "ee7e26d148504b589abd89768755812c",
+                          "name": "",
+                          "model": {
+                            "$ref": "409a69f9f0eb4e35ac05a9add16aa778"
+                          },
+                          "hostEdge": {
+                            "$ref": "f62a86fc82ed4ff9b7564dee09809305"
+                          },
+                          "text": "POST /api/users · /api/spaces",
+                          "left": 415,
+                          "top": 203,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "f62a86fc82ed4ff9b7564dee09809305"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "ee7e26d148504b589abd89768755812c"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "4c0099eba27b4fccaaf3480dd883311d",
+                      "name": "",
+                      "model": {
+                        "$ref": "eb3a9e4cde134a2498d07e18d6091b5c"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "points": "780:262;1150:262",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "468c7110305640d9bc78dd838a9e63d0",
+                          "name": "",
+                          "model": {
+                            "$ref": "eb3a9e4cde134a2498d07e18d6091b5c"
+                          },
+                          "hostEdge": {
+                            "$ref": "4c0099eba27b4fccaaf3480dd883311d"
+                          },
+                          "text": "Validar rol, unicidad y persistir",
+                          "left": 785,
+                          "top": 240,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "4c0099eba27b4fccaaf3480dd883311d"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "468c7110305640d9bc78dd838a9e63d0"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "db2aa194dd8e426d9d3220fc4a39227b",
+                      "name": "",
+                      "model": {
+                        "$ref": "7c7766611382417e8cc9f214766ff316"
+                      },
+                      "tail": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "1150:299;780:299",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "82529f58d7e946d28e682d19bfc53912",
+                          "name": "",
+                          "model": {
+                            "$ref": "7c7766611382417e8cc9f214766ff316"
+                          },
+                          "hostEdge": {
+                            "$ref": "db2aa194dd8e426d9d3220fc4a39227b"
+                          },
+                          "text": "Respuesta: registros creados",
+                          "left": 785,
+                          "top": 277,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "db2aa194dd8e426d9d3220fc4a39227b"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "82529f58d7e946d28e682d19bfc53912"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "24c33072c370485f8461efbc7ca9bbe9",
+                      "name": "",
+                      "model": {
+                        "$ref": "ce36d7de987142ed9e4d87070de50168"
+                      },
+                      "tail": {
+                        "$ref": "212ee058f71e41d7aae2b0501a729f17"
+                      },
+                      "head": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "points": "100:364;410:364",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "4a81c7083a1449289d0a6cebe3cc027a",
+                          "name": "",
+                          "model": {
+                            "$ref": "ce36d7de987142ed9e4d87070de50168"
+                          },
+                          "hostEdge": {
+                            "$ref": "24c33072c370485f8461efbc7ca9bbe9"
+                          },
+                          "text": "Registrar cliente y vehículo",
+                          "left": 105,
+                          "top": 342,
+                          "width": 300,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "24c33072c370485f8461efbc7ca9bbe9"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "4a81c7083a1449289d0a6cebe3cc027a"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "e2c14d5ec1d0414382cebc66b9ef7523",
+                      "name": "",
+                      "model": {
+                        "$ref": "0d937917f2da4ad09a9487d4476b9299"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:401;780:401",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "ea7a5310b96d408db4b11732b110a0ca",
+                          "name": "",
+                          "model": {
+                            "$ref": "0d937917f2da4ad09a9487d4476b9299"
+                          },
+                          "hostEdge": {
+                            "$ref": "e2c14d5ec1d0414382cebc66b9ef7523"
+                          },
+                          "text": "POST /api/clients · /api/vehicles",
+                          "left": 415,
+                          "top": 379,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "e2c14d5ec1d0414382cebc66b9ef7523"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "ea7a5310b96d408db4b11732b110a0ca"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "490906b36fbf47a197ded7993d99fd77",
+                      "name": "",
+                      "model": {
+                        "$ref": "65d5be990d9641a78588ffbc9d6f6950"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "points": "780:438;1150:438",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "7f6ac855ca214c01b29246d7fd73f10f",
+                          "name": "",
+                          "model": {
+                            "$ref": "65d5be990d9641a78588ffbc9d6f6950"
+                          },
+                          "hostEdge": {
+                            "$ref": "490906b36fbf47a197ded7993d99fd77"
+                          },
+                          "text": "Guardar referencias válidas",
+                          "left": 785,
+                          "top": 416,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "490906b36fbf47a197ded7993d99fd77"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "7f6ac855ca214c01b29246d7fd73f10f"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "7a7d4828ba2e4afca7499cae3e0ec14f",
+                      "name": "",
+                      "model": {
+                        "$ref": "b5733bc88bf640bf93c6255c46b413f4"
+                      },
+                      "tail": {
+                        "$ref": "212ee058f71e41d7aae2b0501a729f17"
+                      },
+                      "head": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "points": "100:503;410:503",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "f98f22ef03754d4992e2b9d604cd1ad3",
+                          "name": "",
+                          "model": {
+                            "$ref": "b5733bc88bf640bf93c6255c46b413f4"
+                          },
+                          "hostEdge": {
+                            "$ref": "7a7d4828ba2e4afca7499cae3e0ec14f"
+                          },
+                          "text": "Crear mensualidad del periodo",
+                          "left": 105,
+                          "top": 481,
+                          "width": 300,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "7a7d4828ba2e4afca7499cae3e0ec14f"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "f98f22ef03754d4992e2b9d604cd1ad3"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "f966ea9a52e646fb879c156871a7586f",
+                      "name": "",
+                      "model": {
+                        "$ref": "e8a50b921ef044a181871d3704c1c8e3"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:540;780:540",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "4d6c7bda9f464b2fb935c70ef27b3773",
+                          "name": "",
+                          "model": {
+                            "$ref": "e8a50b921ef044a181871d3704c1c8e3"
+                          },
+                          "hostEdge": {
+                            "$ref": "f966ea9a52e646fb879c156871a7586f"
+                          },
+                          "text": "POST /api/memberships",
+                          "left": 415,
+                          "top": 518,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "f966ea9a52e646fb879c156871a7586f"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "4d6c7bda9f464b2fb935c70ef27b3773"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "ced3710c757942e2b5e01bf371f22042",
+                      "name": "",
+                      "model": {
+                        "$ref": "e2058d8c72414e99b0a81d504b06c7bf"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "points": "780:577;1150:577",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "1d36fbd765b74ce98f576669ffcb4cc5",
+                          "name": "",
+                          "model": {
+                            "$ref": "e2058d8c72414e99b0a81d504b06c7bf"
+                          },
+                          "hostEdge": {
+                            "$ref": "ced3710c757942e2b5e01bf371f22042"
+                          },
+                          "text": "Transacción + índice vehículo/periodo",
+                          "left": 785,
+                          "top": 555,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "ced3710c757942e2b5e01bf371f22042"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "1d36fbd765b74ce98f576669ffcb4cc5"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "ae768fb526f44e1d852bb4229caa04b3",
+                      "name": "",
+                      "model": {
+                        "$ref": "a7d8ea778d94433a94cf406d0e410c2e"
+                      },
+                      "tail": {
+                        "$ref": "212ee058f71e41d7aae2b0501a729f17"
+                      },
+                      "head": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "points": "100:614;410:614",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "e37af74063e545d1b0446828d5c806cd",
+                          "name": "",
+                          "model": {
+                            "$ref": "a7d8ea778d94433a94cf406d0e410c2e"
+                          },
+                          "hostEdge": {
+                            "$ref": "ae768fb526f44e1d852bb4229caa04b3"
+                          },
+                          "text": "Elegir medio y referencia",
+                          "left": 105,
+                          "top": 592,
+                          "width": 300,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "ae768fb526f44e1d852bb4229caa04b3"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "e37af74063e545d1b0446828d5c806cd"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "69953b06ac0e445f879cc48dfc4b8b76",
+                      "name": "",
+                      "model": {
+                        "$ref": "138245c490f84eaa8d384a1f608e6b15"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:651;780:651",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "ddfdc58012674b2db75a9c78e96e8c93",
+                          "name": "",
+                          "model": {
+                            "$ref": "138245c490f84eaa8d384a1f608e6b15"
+                          },
+                          "hostEdge": {
+                            "$ref": "69953b06ac0e445f879cc48dfc4b8b76"
+                          },
+                          "text": "POST /api/payments",
+                          "left": 415,
+                          "top": 629,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "69953b06ac0e445f879cc48dfc4b8b76"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "ddfdc58012674b2db75a9c78e96e8c93"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "efc0cea3768e4fefab2420fe0cf7c12a",
+                      "name": "",
+                      "model": {
+                        "$ref": "95bc4f206f4a48d78c5d3cf85e333450"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "points": "780:688;1150:688",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "927500d22cf7412c8452a1171deefd4c",
+                          "name": "",
+                          "model": {
+                            "$ref": "95bc4f206f4a48d78c5d3cf85e333450"
+                          },
+                          "hostEdge": {
+                            "$ref": "efc0cea3768e4fefab2420fe0cf7c12a"
+                          },
+                          "text": "Transacción: saldo > 0, registrar saldo completo",
+                          "left": 785,
+                          "top": 666,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "efc0cea3768e4fefab2420fe0cf7c12a"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "927500d22cf7412c8452a1171deefd4c"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "d38bb89ff8f847db97ded2ef5b454788",
+                      "name": "",
+                      "model": {
+                        "$ref": "22257a778b484ac2b4fb6cf482e5ecad"
+                      },
+                      "tail": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "1150:725;780:725",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "bf60daf22c464d9c90cf47e4f0b5d647",
+                          "name": "",
+                          "model": {
+                            "$ref": "22257a778b484ac2b4fb6cf482e5ecad"
+                          },
+                          "hostEdge": {
+                            "$ref": "d38bb89ff8f847db97ded2ef5b454788"
+                          },
+                          "text": "Respuesta: pago confirmado",
+                          "left": 785,
+                          "top": 703,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "d38bb89ff8f847db97ded2ef5b454788"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "bf60daf22c464d9c90cf47e4f0b5d647"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "3665eaaa717f4d83a39306b948e788be",
+                      "name": "",
+                      "model": {
+                        "$ref": "30eca646a46246818f1522f7de98009f"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:762;780:762",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "000e22e8c48c40f1bea92cc4dfacdc48",
+                          "name": "",
+                          "model": {
+                            "$ref": "30eca646a46246818f1522f7de98009f"
+                          },
+                          "hostEdge": {
+                            "$ref": "3665eaaa717f4d83a39306b948e788be"
+                          },
+                          "text": "GET /api/payments/:id/receipt",
+                          "left": 415,
+                          "top": 740,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "3665eaaa717f4d83a39306b948e788be"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "000e22e8c48c40f1bea92cc4dfacdc48"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "d24f4bbb57954cc4b6c0e29ed1ffbc90",
+                      "name": "",
+                      "model": {
+                        "$ref": "3eb71ac846854fd48dbe423c26bdadf6"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "points": "780:799;1150:799",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "f9bf7d5ef57d42de93c0e919de0f22d8",
+                          "name": "",
+                          "model": {
+                            "$ref": "3eb71ac846854fd48dbe423c26bdadf6"
+                          },
+                          "hostEdge": {
+                            "$ref": "d24f4bbb57954cc4b6c0e29ed1ffbc90"
+                          },
+                          "text": "Consultar pago, mensualidad y operador",
+                          "left": 785,
+                          "top": 777,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "d24f4bbb57954cc4b6c0e29ed1ffbc90"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "f9bf7d5ef57d42de93c0e919de0f22d8"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "8d785c79fd454babbb9f46efebf9b5d2",
+                      "name": "",
+                      "model": {
+                        "$ref": "5763509b69f249478c0bcc3e3ea864a5"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "points": "780:836;410:836",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "a5a95415292a44049e59e4863d2360e0",
+                          "name": "",
+                          "model": {
+                            "$ref": "5763509b69f249478c0bcc3e3ea864a5"
+                          },
+                          "hostEdge": {
+                            "$ref": "8d785c79fd454babbb9f46efebf9b5d2"
+                          },
+                          "text": "Respuesta: comprobante y estado",
+                          "left": 415,
+                          "top": 814,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "8d785c79fd454babbb9f46efebf9b5d2"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "a5a95415292a44049e59e4863d2360e0"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "5c8490b591ff46e5bd3410ab6bcf8a7f",
+                      "name": "",
+                      "model": {
+                        "$ref": "224e3a02a1f44fddbfe8d457414e2fc3"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:901;780:901",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "eb2de97fc3ee46ff97c27f5791e1fb48",
+                          "name": "",
+                          "model": {
+                            "$ref": "224e3a02a1f44fddbfe8d457414e2fc3"
+                          },
+                          "hostEdge": {
+                            "$ref": "5c8490b591ff46e5bd3410ab6bcf8a7f"
+                          },
+                          "text": "POST /api/entries (mensualidad pagada)",
+                          "left": 415,
+                          "top": 879,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "5c8490b591ff46e5bd3410ab6bcf8a7f"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "eb2de97fc3ee46ff97c27f5791e1fb48"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "4ca0599a78934ced9c3644af5a77e0f2",
+                      "name": "",
+                      "model": {
+                        "$ref": "71339461c1c44bca916ef32a4a95c13e"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "points": "780:938;1150:938",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "8e598f0da8d1423eb495c5416e2ee8a2",
+                          "name": "",
+                          "model": {
+                            "$ref": "71339461c1c44bca916ef32a4a95c13e"
+                          },
+                          "hostEdge": {
+                            "$ref": "4ca0599a78934ced9c3644af5a77e0f2"
+                          },
+                          "text": "Ocupar celda; conservar tarifa de ingreso",
+                          "left": 785,
+                          "top": 916,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "4ca0599a78934ced9c3644af5a77e0f2"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "8e598f0da8d1423eb495c5416e2ee8a2"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "11c72bc6f53d4de7b89e73b09e6ae42a",
+                      "name": "",
+                      "model": {
+                        "$ref": "a6985be9610b46b68c7e0662de0d8161"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:975;780:975",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "cec283a8af624509980d6d2b4c2c66f1",
+                          "name": "",
+                          "model": {
+                            "$ref": "a6985be9610b46b68c7e0662de0d8161"
+                          },
+                          "hostEdge": {
+                            "$ref": "11c72bc6f53d4de7b89e73b09e6ae42a"
+                          },
+                          "text": "GET /api/exit-check/:plate",
+                          "left": 415,
+                          "top": 953,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "11c72bc6f53d4de7b89e73b09e6ae42a"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "cec283a8af624509980d6d2b4c2c66f1"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "3d2ac13dd90f466f9f4df6087d6d796d",
+                      "name": "",
+                      "model": {
+                        "$ref": "392b2867dd804c94a0ad0aa2af8b2b31"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "points": "780:1012;410:1012",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "72585faa442641c799e8826543eb45f6",
+                          "name": "",
+                          "model": {
+                            "$ref": "392b2867dd804c94a0ad0aa2af8b2b31"
+                          },
+                          "hostEdge": {
+                            "$ref": "3d2ac13dd90f466f9f4df6087d6d796d"
+                          },
+                          "text": "Respuesta: cotización (mensualidad: cero)",
+                          "left": 415,
+                          "top": 990,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "3d2ac13dd90f466f9f4df6087d6d796d"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "72585faa442641c799e8826543eb45f6"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "5d8eed3efc17431fab4589bc22497567",
+                      "name": "",
+                      "model": {
+                        "$ref": "0487042d6a9548778b432e526f74af39"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:1049;780:1049",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "b44c423f34aa4eddae5256aed64ea65c",
+                          "name": "",
+                          "model": {
+                            "$ref": "0487042d6a9548778b432e526f74af39"
+                          },
+                          "hostEdge": {
+                            "$ref": "5d8eed3efc17431fab4589bc22497567"
+                          },
+                          "text": "POST /api/exits (horas: validar cotización)",
+                          "left": 415,
+                          "top": 1027,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "5d8eed3efc17431fab4589bc22497567"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "b44c423f34aa4eddae5256aed64ea65c"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "7fbb294b2de54494b71973d9ea393d01",
+                      "name": "",
+                      "model": {
+                        "$ref": "f946be2057bf45f68f00882904ca5811"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "points": "780:1086;1150:1086",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "b68ba6d7082d4e1faa3083e17a44d50e",
+                          "name": "",
+                          "model": {
+                            "$ref": "f946be2057bf45f68f00882904ca5811"
+                          },
+                          "hostEdge": {
+                            "$ref": "7fbb294b2de54494b71973d9ea393d01"
+                          },
+                          "text": "Transacción: finalizar y liberar celda",
+                          "left": 785,
+                          "top": 1064,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "7fbb294b2de54494b71973d9ea393d01"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "b68ba6d7082d4e1faa3083e17a44d50e"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "1121402622de4e098a357bda7fb92e6e",
+                      "name": "",
+                      "model": {
+                        "$ref": "9be10602118240d4bfcc45fe3eb811ba"
+                      },
+                      "tail": {
+                        "$ref": "bf41570dfbce42e5a488d7ebb271f6e4"
+                      },
+                      "head": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "points": "410:1151;780:1151",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "86fb40310ab7492bb87faaa4e0e43cc2",
+                          "name": "",
+                          "model": {
+                            "$ref": "9be10602118240d4bfcc45fe3eb811ba"
+                          },
+                          "hostEdge": {
+                            "$ref": "1121402622de4e098a357bda7fb92e6e"
+                          },
+                          "text": "POST /api/payments/:id/void (administrador)",
+                          "left": 415,
+                          "top": 1129,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "1121402622de4e098a357bda7fb92e6e"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "86fb40310ab7492bb87faaa4e0e43cc2"
+                      }
+                    },
+                    {
+                      "_type": "UMLSeqMessageView",
+                      "_id": "8bc0cf7f1a4d4edda5e45f90a148fc4c",
+                      "name": "",
+                      "model": {
+                        "$ref": "77db1aac5fef452bb4ba1ad0c1a2af08"
+                      },
+                      "tail": {
+                        "$ref": "78ab57878e784978b4b906c132d3b322"
+                      },
+                      "head": {
+                        "$ref": "e58f5f00461247898d2a53f2a783d0dc"
+                      },
+                      "points": "780:1188;1150:1188",
+                      "lineStyle": 1,
+                      "_parent": {
+                        "$ref": "54a033b1a9e94901a22cfa064bba4c79"
+                      },
+                      "subViews": [
+                        {
+                          "_type": "EdgeLabelView",
+                          "_id": "01dc400e0ddf4495a1b365c729fc9d39",
+                          "name": "",
+                          "model": {
+                            "$ref": "77db1aac5fef452bb4ba1ad0c1a2af08"
+                          },
+                          "hostEdge": {
+                            "$ref": "8bc0cf7f1a4d4edda5e45f90a148fc4c"
+                          },
+                          "text": "Exigir motivo; conservar autor, fecha y original",
+                          "left": 785,
+                          "top": 1166,
+                          "width": 360,
+                          "height": 20,
+                          "font": "Arial;12;0",
+                          "edgePosition": 1,
+                          "visible": true,
+                          "_parent": {
+                            "$ref": "8bc0cf7f1a4d4edda5e45f90a148fc4c"
+                          }
+                        }
+                      ],
+                      "nameLabel": {
+                        "$ref": "01dc400e0ddf4495a1b365c729fc9d39"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  }
+                }
+              ],
+              "participants": [
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "a03c36e0a0ca47069fca04955ed0086b",
+                  "name": "Administrador / operador",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "represent": {
+                    "$ref": "f78ad091d30d4521b09666eae707ecf1"
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "22e7159863b34fedb5af0cd3c825b384",
+                  "name": "React · main.jsx",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "represent": {
+                    "$ref": "1c7a45a3367b4a7f9230a74f4673fad7"
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "ec7d3632a4f543508f108a4dfe000fcb",
+                  "name": "Express · index.js",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "represent": {
+                    "$ref": "5cedb674f8d14cfd92b1e537af5da57b"
+                  }
+                },
+                {
+                  "_type": "UMLLifeline",
+                  "_id": "e793044d77524c36bfd76557620b69d8",
+                  "name": "MongoDB · db.js",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "represent": {
+                    "$ref": "c92694f3b8ec4a9981f8ebbeadf9def5"
+                  }
+                }
+              ],
+              "messages": [
+                {
+                  "_type": "UMLMessage",
+                  "_id": "c6e75e71938245dfa74f94c2b44f3fa4",
+                  "name": "Crear usuario y celda (administrador)",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "a03c36e0a0ca47069fca04955ed0086b"
+                  },
+                  "target": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "409a69f9f0eb4e35ac05a9add16aa778",
+                  "name": "POST /api/users · /api/spaces",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "eb3a9e4cde134a2498d07e18d6091b5c",
+                  "name": "Validar rol, unicidad y persistir",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "7c7766611382417e8cc9f214766ff316",
+                  "name": "Respuesta: registros creados",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "ce36d7de987142ed9e4d87070de50168",
+                  "name": "Registrar cliente y vehículo",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "a03c36e0a0ca47069fca04955ed0086b"
+                  },
+                  "target": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "0d937917f2da4ad09a9487d4476b9299",
+                  "name": "POST /api/clients · /api/vehicles",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "65d5be990d9641a78588ffbc9d6f6950",
+                  "name": "Guardar referencias válidas",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "b5733bc88bf640bf93c6255c46b413f4",
+                  "name": "Crear mensualidad del periodo",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "a03c36e0a0ca47069fca04955ed0086b"
+                  },
+                  "target": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "e8a50b921ef044a181871d3704c1c8e3",
+                  "name": "POST /api/memberships",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "e2058d8c72414e99b0a81d504b06c7bf",
+                  "name": "Transacción + índice vehículo/periodo",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "a7d8ea778d94433a94cf406d0e410c2e",
+                  "name": "Elegir medio y referencia",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "a03c36e0a0ca47069fca04955ed0086b"
+                  },
+                  "target": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "138245c490f84eaa8d384a1f608e6b15",
+                  "name": "POST /api/payments",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "95bc4f206f4a48d78c5d3cf85e333450",
+                  "name": "Transacción: saldo > 0, registrar saldo completo",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "22257a778b484ac2b4fb6cf482e5ecad",
+                  "name": "Respuesta: pago confirmado",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "30eca646a46246818f1522f7de98009f",
+                  "name": "GET /api/payments/:id/receipt",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "3eb71ac846854fd48dbe423c26bdadf6",
+                  "name": "Consultar pago, mensualidad y operador",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "5763509b69f249478c0bcc3e3ea864a5",
+                  "name": "Respuesta: comprobante y estado",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "224e3a02a1f44fddbfe8d457414e2fc3",
+                  "name": "POST /api/entries (mensualidad pagada)",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "71339461c1c44bca916ef32a4a95c13e",
+                  "name": "Ocupar celda; conservar tarifa de ingreso",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "a6985be9610b46b68c7e0662de0d8161",
+                  "name": "GET /api/exit-check/:plate",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "392b2867dd804c94a0ad0aa2af8b2b31",
+                  "name": "Respuesta: cotización (mensualidad: cero)",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "messageSort": "reply"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "0487042d6a9548778b432e526f74af39",
+                  "name": "POST /api/exits (horas: validar cotización)",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "f946be2057bf45f68f00882904ca5811",
+                  "name": "Transacción: finalizar y liberar celda",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "9be10602118240d4bfcc45fe3eb811ba",
+                  "name": "POST /api/payments/:id/void (administrador)",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "22e7159863b34fedb5af0cd3c825b384"
+                  },
+                  "target": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "messageSort": "synchCall"
+                },
+                {
+                  "_type": "UMLMessage",
+                  "_id": "77db1aac5fef452bb4ba1ad0c1a2af08",
+                  "name": "Exigir motivo; conservar autor, fecha y original",
+                  "_parent": {
+                    "$ref": "6d4fbabe28274bf381f77a7cb2dfbd20"
+                  },
+                  "source": {
+                    "$ref": "ec7d3632a4f543508f108a4dfe000fcb"
+                  },
+                  "target": {
+                    "$ref": "e793044d77524c36bfd76557620b69d8"
+                  },
+                  "messageSort": "synchCall"
+                }
+              ],
+              "_parent": {
+                "$ref": "1082c4997cf94fd5bc0cdfc44ed9cb6e"
+              }
+            }
+          ],
+          "_parent": {
+            "$ref": "99849aa2339340bf8303f4b6637f9f3b"
+          },
+          "attributes": [
+            {
+              "_type": "UMLAttribute",
+              "_id": "f78ad091d30d4521b09666eae707ecf1",
+              "name": "Administrador / operador",
+              "_parent": {
+                "$ref": "1082c4997cf94fd5bc0cdfc44ed9cb6e"
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "1c7a45a3367b4a7f9230a74f4673fad7",
+              "name": "React · main.jsx",
+              "_parent": {
+                "$ref": "1082c4997cf94fd5bc0cdfc44ed9cb6e"
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "5cedb674f8d14cfd92b1e537af5da57b",
+              "name": "Express · index.js",
+              "_parent": {
+                "$ref": "1082c4997cf94fd5bc0cdfc44ed9cb6e"
+              }
+            },
+            {
+              "_type": "UMLAttribute",
+              "_id": "c92694f3b8ec4a9981f8ebbeadf9def5",
+              "name": "MongoDB · db.js",
+              "_parent": {
+                "$ref": "1082c4997cf94fd5bc0cdfc44ed9cb6e"
+              }
+            }
+          ]
+        },
+        {
+          "_type": "UMLPackage",
+          "_id": "28f00ed0f16e47f9b8d493f7d68a499d",
+          "name": "CD-03 · Componentes I1–I3",
+          "ownedElements": [
+            {
+              "_type": "UMLComponentDiagram",
+              "_id": "9de79daaa71d4a4b81e069d2336fa7d0",
+              "name": "CD-03 · Componentes I1–I3",
+              "ownedViews": [
+                {
+                  "_type": "UMLComponentView",
+                  "_id": "bc7fd0358db5427ab87a123949f3fbf0",
+                  "name": "",
+                  "model": {
+                    "$ref": "84a0cf5eca0943ed8b6d7537f64d9a79"
+                  },
+                  "left": 40,
+                  "top": 120,
+                  "width": 300,
+                  "height": 150,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "77d15e88785a446a9e85f3f10bf29943",
+                      "name": "",
+                      "model": {
+                        "$ref": "84a0cf5eca0943ed8b6d7537f64d9a79"
+                      },
+                      "left": 45,
+                      "top": 125,
+                      "width": 290,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "aba216b33d3140b584c4c7a8585510d1",
+                          "name": "",
+                          "text": "React · client/src/main.jsx",
+                          "left": 46,
+                          "top": 126,
+                          "width": 288,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "77d15e88785a446a9e85f3f10bf29943"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "bc7fd0358db5427ab87a123949f3fbf0"
+                      },
+                      "nameLabel": {
+                        "$ref": "aba216b33d3140b584c4c7a8585510d1"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  },
+                  "nameCompartment": {
+                    "$ref": "77d15e88785a446a9e85f3f10bf29943"
+                  }
+                },
+                {
+                  "_type": "UMLComponentView",
+                  "_id": "9c84689b495c49e4b9f464886c5178a7",
+                  "name": "",
+                  "model": {
+                    "$ref": "20c66d2eb8354c44945ef8d8321443a5"
+                  },
+                  "left": 430,
+                  "top": 120,
+                  "width": 330,
+                  "height": 150,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "50e169998dfe40ca88efa6a7058aa7b8",
+                      "name": "",
+                      "model": {
+                        "$ref": "20c66d2eb8354c44945ef8d8321443a5"
+                      },
+                      "left": 435,
+                      "top": 125,
+                      "width": 320,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "f93d7dbb1a3f4b3c96575a42de59f546",
+                          "name": "",
+                          "text": "Express · server/index.js",
+                          "left": 436,
+                          "top": 126,
+                          "width": 318,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "50e169998dfe40ca88efa6a7058aa7b8"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "9c84689b495c49e4b9f464886c5178a7"
+                      },
+                      "nameLabel": {
+                        "$ref": "f93d7dbb1a3f4b3c96575a42de59f546"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  },
+                  "nameCompartment": {
+                    "$ref": "50e169998dfe40ca88efa6a7058aa7b8"
+                  }
+                },
+                {
+                  "_type": "UMLComponentView",
+                  "_id": "c35c9634f4eb4be7a88cbaf767f122df",
+                  "name": "",
+                  "model": {
+                    "$ref": "83d145ec740a4ddd9bd7bc2cbf11f331"
+                  },
+                  "left": 850,
+                  "top": 120,
+                  "width": 300,
+                  "height": 150,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "aa978f4a127e40679ca8a5f4f0dd5234",
+                      "name": "",
+                      "model": {
+                        "$ref": "83d145ec740a4ddd9bd7bc2cbf11f331"
+                      },
+                      "left": 855,
+                      "top": 125,
+                      "width": 290,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "fba294f85ed6436a98812833ddc545f1",
+                          "name": "",
+                          "text": "Reglas · server/domain.js",
+                          "left": 856,
+                          "top": 126,
+                          "width": 288,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "aa978f4a127e40679ca8a5f4f0dd5234"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "c35c9634f4eb4be7a88cbaf767f122df"
+                      },
+                      "nameLabel": {
+                        "$ref": "fba294f85ed6436a98812833ddc545f1"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  },
+                  "nameCompartment": {
+                    "$ref": "aa978f4a127e40679ca8a5f4f0dd5234"
+                  }
+                },
+                {
+                  "_type": "UMLComponentView",
+                  "_id": "37956d578588463a98f28e9301c0ca5f",
+                  "name": "",
+                  "model": {
+                    "$ref": "dad973bf16ee4d14bf8a3fb98b6dfde1"
+                  },
+                  "left": 430,
+                  "top": 450,
+                  "width": 330,
+                  "height": 150,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "95ab7e3c085140ad8226ae6418940ad6",
+                      "name": "",
+                      "model": {
+                        "$ref": "dad973bf16ee4d14bf8a3fb98b6dfde1"
+                      },
+                      "left": 435,
+                      "top": 455,
+                      "width": 320,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "c36dd129925f40d4be2ec9e3cb061254",
+                          "name": "",
+                          "text": "Datos · server/db.js",
+                          "left": 436,
+                          "top": 456,
+                          "width": 318,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "95ab7e3c085140ad8226ae6418940ad6"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "37956d578588463a98f28e9301c0ca5f"
+                      },
+                      "nameLabel": {
+                        "$ref": "c36dd129925f40d4be2ec9e3cb061254"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  },
+                  "nameCompartment": {
+                    "$ref": "95ab7e3c085140ad8226ae6418940ad6"
+                  }
+                },
+                {
+                  "_type": "UMLComponentView",
+                  "_id": "dd84cfbc2e4e4e758e8058db02353a38",
+                  "name": "",
+                  "model": {
+                    "$ref": "cdae78501ef0469084cbb26f1f05ebbb"
+                  },
+                  "left": 850,
+                  "top": 450,
+                  "width": 300,
+                  "height": 150,
+                  "font": "Arial;13;0",
+                  "fillColor": "#ffffff",
+                  "lineColor": "#18344c",
+                  "fontColor": "#18344c",
+                  "wordWrap": true,
+                  "showShadow": false,
+                  "subViews": [
+                    {
+                      "_type": "UMLNameCompartmentView",
+                      "_id": "454dcc4c4802427fbf72df53b0ea58dc",
+                      "name": "",
+                      "model": {
+                        "$ref": "cdae78501ef0469084cbb26f1f05ebbb"
+                      },
+                      "left": 855,
+                      "top": 455,
+                      "width": 290,
+                      "height": 32,
+                      "subViews": [
+                        {
+                          "_type": "LabelView",
+                          "_id": "878944b86c8d4e80ab816cafbccfea44",
+                          "name": "",
+                          "text": "MongoDB · replica set",
+                          "left": 856,
+                          "top": 456,
+                          "width": 288,
+                          "height": 30,
+                          "font": "Arial;13;0",
+                          "horizontalAlignment": 2,
+                          "verticalAlignment": 5,
+                          "wordWrap": true,
+                          "_parent": {
+                            "$ref": "454dcc4c4802427fbf72df53b0ea58dc"
+                          }
+                        }
+                      ],
+                      "_parent": {
+                        "$ref": "dd84cfbc2e4e4e758e8058db02353a38"
+                      },
+                      "nameLabel": {
+                        "$ref": "878944b86c8d4e80ab816cafbccfea44"
+                      }
+                    }
+                  ],
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  },
+                  "nameCompartment": {
+                    "$ref": "454dcc4c4802427fbf72df53b0ea58dc"
+                  }
+                },
+                {
+                  "_type": "UMLDependencyView",
+                  "_id": "7f3741ec83b64883a07cb9bb33088a15",
+                  "name": "",
+                  "model": {
+                    "$ref": "8aea5c0f741d48e4896b6dbe48c28621"
+                  },
+                  "tail": {
+                    "$ref": "bc7fd0358db5427ab87a123949f3fbf0"
+                  },
+                  "head": {
+                    "$ref": "9c84689b495c49e4b9f464886c5178a7"
+                  },
+                  "points": "340:190;430:190",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  }
+                },
+                {
+                  "_type": "UMLDependencyView",
+                  "_id": "d84c092fe32f4188b61735067a055f5f",
+                  "name": "",
+                  "model": {
+                    "$ref": "d4b3b626516e45c087a5b7d68db6e706"
+                  },
+                  "tail": {
+                    "$ref": "9c84689b495c49e4b9f464886c5178a7"
+                  },
+                  "head": {
+                    "$ref": "c35c9634f4eb4be7a88cbaf767f122df"
+                  },
+                  "points": "760:190;850:190",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  }
+                },
+                {
+                  "_type": "UMLDependencyView",
+                  "_id": "b9f5cac1c0dc4918a38c10f7939df567",
+                  "name": "",
+                  "model": {
+                    "$ref": "8e7bd6b3e54b4e2a8bf59fe4178b8a89"
+                  },
+                  "tail": {
+                    "$ref": "9c84689b495c49e4b9f464886c5178a7"
+                  },
+                  "head": {
+                    "$ref": "37956d578588463a98f28e9301c0ca5f"
+                  },
+                  "points": "595:270;595:450",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  }
+                },
+                {
+                  "_type": "UMLDependencyView",
+                  "_id": "2cb1d7cce8a140dca78b4c89852694ed",
+                  "name": "",
+                  "model": {
+                    "$ref": "8a39ab7781ae46479dfec05e1ab5267e"
+                  },
+                  "tail": {
+                    "$ref": "37956d578588463a98f28e9301c0ca5f"
+                  },
+                  "head": {
+                    "$ref": "dd84cfbc2e4e4e758e8058db02353a38"
+                  },
+                  "points": "760:520;850:520",
+                  "lineStyle": 1,
+                  "_parent": {
+                    "$ref": "9de79daaa71d4a4b81e069d2336fa7d0"
+                  }
+                }
+              ],
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              }
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "84a0cf5eca0943ed8b6d7537f64d9a79",
+              "name": "React · client/src/main.jsx",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              }
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "20c66d2eb8354c44945ef8d8321443a5",
+              "name": "Express · server/index.js",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              }
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "83d145ec740a4ddd9bd7bc2cbf11f331",
+              "name": "Reglas · server/domain.js",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              }
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "dad973bf16ee4d14bf8a3fb98b6dfde1",
+              "name": "Datos · server/db.js",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              }
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "cdae78501ef0469084cbb26f1f05ebbb",
+              "name": "MongoDB · replica set",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              }
+            },
+            {
+              "_type": "UMLDependency",
+              "_id": "8aea5c0f741d48e4896b6dbe48c28621",
+              "name": "HTTP /api",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              },
+              "source": {
+                "$ref": "84a0cf5eca0943ed8b6d7537f64d9a79"
+              },
+              "target": {
+                "$ref": "20c66d2eb8354c44945ef8d8321443a5"
+              }
+            },
+            {
+              "_type": "UMLDependency",
+              "_id": "d4b3b626516e45c087a5b7d68db6e706",
+              "name": "import",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              },
+              "source": {
+                "$ref": "20c66d2eb8354c44945ef8d8321443a5"
+              },
+              "target": {
+                "$ref": "83d145ec740a4ddd9bd7bc2cbf11f331"
+              }
+            },
+            {
+              "_type": "UMLDependency",
+              "_id": "8e7bd6b3e54b4e2a8bf59fe4178b8a89",
+              "name": "import",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              },
+              "source": {
+                "$ref": "20c66d2eb8354c44945ef8d8321443a5"
+              },
+              "target": {
+                "$ref": "dad973bf16ee4d14bf8a3fb98b6dfde1"
+              }
+            },
+            {
+              "_type": "UMLDependency",
+              "_id": "8a39ab7781ae46479dfec05e1ab5267e",
+              "name": "driver",
+              "_parent": {
+                "$ref": "28f00ed0f16e47f9b8d493f7d68a499d"
+              },
+              "source": {
+                "$ref": "dad973bf16ee4d14bf8a3fb98b6dfde1"
+              },
+              "target": {
+                "$ref": "cdae78501ef0469084cbb26f1f05ebbb"
+              }
+            }
+          ],
+          "_parent": {
+            "$ref": "99849aa2339340bf8303f4b6637f9f3b"
+          }
+        }
+      ],
+      "_parent": {
+        "$ref": "9e2ecf922cbf490d999627a0becfcecd"
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "autos-colombia-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "init": "node init.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "bcryptjs": "^3.0.2",
+    "express-session": "^1.18.2",
+    "helmet": "^8.1.0",
+    "dotenv": "^17.2.0",
+    "express-rate-limit": "^8.1.0",
+    "mongodb": "^6.20.0"
+  }
+}

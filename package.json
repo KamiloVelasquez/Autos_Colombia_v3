@@ -1,0 +1,13 @@
+{
+  "name": "autos-colombia-iteracion3",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "npm start --prefix server",
+    "init": "npm run init --prefix server",
+    "build": "npm run build --prefix client",
+    "test": "node --test tests/domain.test.js",
+    "test:integration": "node tests/mongo-integration.mjs"
+  }
+}

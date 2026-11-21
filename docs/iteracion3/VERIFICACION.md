@@ -1,0 +1,12 @@
+# Verificación de esta entrega
+- Base: commit 67fe742dc2eb4311eadd071ddbff85151dea0519.
+- Dominio: 8/8 pruebas aprobadas (npm test).
+- Integración: 40/40 comprobaciones aprobadas, incluida una de navegador. Fecha registrada: 2026-11-20T02:53:17.982Z.
+- Base: MongoDB replica set temporal, datos ficticios. No se conectó a la base del estudiante.
+- React: npm run build correcto; compilado incluido en client/dist.
+- Comprobante mensual: consulta autenticada, ID inválido/inexistente, autorización y motivo de anulación; vista en Chrome y PDF por impresión comprobados.
+- Modelo .mdj: 3 diagramas; IDs únicos y referencias resueltas. Sin verificación en StarUML.
+- Mockups: seis pantallas, navegación y validaciones de referencia/motivo probadas en navegador.
+- Informe: 20 páginas; extracción de texto sin páginas vacías, inspección visual de diagramas, tabla de pruebas y mockup.
+- La primera prueba de navegador falló porque el puerto aleatorio del arnés no estaba en los orígenes permitidos. Se ajustó exclusivamente el arnés a un puerto de prueba explícito, se repitió y pasó; no se debilitó la protección de la aplicación.
+- Pendientes: StarUML, publicación GitHub, pruebas manuales completas (incluido reinicio/persistencia) en el entorno del estudiante.
